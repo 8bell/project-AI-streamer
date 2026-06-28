@@ -1,0 +1,38 @@
+# MIO 認識的人：要讓 MIO 記住的對象。
+# 每個人：id（穩定內部識別，之後 memory 會用它 reference）、name（MIO 怎麼稱呼）、
+#        relation（關係，字串）、accounts（各平台帳號：type 平台 + id 該平台 user_id）、
+#        notes（MIO 記得的事，可多條）。
+# 要 MIO 記住誰，就往 people 加一筆。
+people:
+  - id: bell
+    name: Bell
+    relation: 創造者兼開發者
+    accounts:
+      - type: local                 # 打字測試台：id = 你輸入的名字
+        id: Bell
+      - type: youtube
+        id: UC7ImRqSx0yqKqvLgrOZdt0w
+    notes:
+      - 做出 MIO 的人。
+
+  - id: huhu
+    name: 虎虎
+    relation: 朋友
+    accounts:
+      - type: local
+        id: 虎虎
+      # - type: youtube
+      #   id: UCxxxxxxxx
+    notes:
+      - Bell的朋友。
+
+  - id: hihi
+    name: 海海
+    relation: 朋友
+    accounts:
+      - type: local
+        id: 海海
+      # - type: youtube
+      #   id: UCxxxxxxxx
+    notes:
+      - Bell的朋友。
